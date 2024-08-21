@@ -5,7 +5,10 @@
 ## Function Naming
 We will use PascalCase for functions, ordinarily functions should start with a capital letter and have a capital letter for each new word. 
 `func FuncName()`
+#### Operands
 By convention we will have `self` be the first operand, and if not then any sort of function that takes in the character object followed by, input, and when necessary delta.
+
+Use the same naming convention as variables and use type annotations for non self operands ie. `func DoSomething(self, delta: float)`
 ## Class Naming
 Use PascalCase the same as function naming ie. `class_name ClassName`.
 
