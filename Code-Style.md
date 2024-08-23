@@ -11,5 +11,7 @@ By convention we will have `self` be the first operand, and if not then any sort
 Use the same naming convention as variables and use type annotations for non self operands ie. `func DoSomething(self, delta: float)`
 ## Class Naming
 Use PascalCase the same as function naming ie. `class_name ClassName`.
+# Gdformat
+Please run `gdformat --line-length 100 *` in the scripts folder before pushing.
 
 
